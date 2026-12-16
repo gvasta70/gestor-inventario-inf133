@@ -98,11 +98,7 @@ export default function Login() {
         <Link to="/registro">Crear una cuenta</Link>
       </div>
 
-      <div className="demo-datos">
-        <strong>Cuentas de prueba</strong>
-        <span>Admin: admin@tienda.com / Admin123!</span>
-        <span>Empleado: empleado@tienda.com / Empleado123!</span>
-      </div>
+      
     </AuthShell>
   )
 }
